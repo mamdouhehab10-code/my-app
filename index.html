@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محلل الشخصية الأسطوري | NEO-PSYCHO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔮 محلل الشخصية الذكي</h1>
+        <p id="welcome-msg">مرحباً بك في أحدث منصة تفاعلية لتحليل الطباع والأبراج!</p>
+
+        <div id="start-area" class="start-card">
+            <p class="intro-text">جاهز تكتشف خبايا شخصيتك وبرجك الحقيقي بدقة 100%؟ النظام هيختار لك 15 سؤال عشوائي من بنك الأسئلة الذكي.</p>
+            <button onclick="startQuiz()" class="btn-start-neon">ابدأ الاختبار الآن 🚀</button>
+        </div>
+
+        <div id="quiz-area" class="hidden">
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <div id="question-box" class="quiz-card">
+                <span id="q-counter" class="q-number"></span>
+                <h2 id="question-text">Loading...</h2>
+                <div id="options-area"></div>
+            </div>
+        </div>
+
+        <div id="result-area" class="hidden">
+            <span class="badge">النتيجة النهائية المخزنة</span>
+            <h2 class="section-title">تمت المعالجة بنجاح ✨</h2>
+            
+            <div class="cards-container">
+                <div class="card border-purple">
+                    <div class="card-icon">🦁</div>
+                    <h3>البرج الفلكي</h3>
+                    <p id="res-zodiac">...</p>
+                </div>
+                <div class="card border-blue">
+                    <div class="card-icon">👑</div>
+                    <h3>نمط الشخصية</h3>
+                    <p id="res-type">...</p>
+                </div>
+                <div class="card border-cyan">
+                    <div class="card-icon">🧠</div>
+                    <h3>التحليل النفسي</h3>
+                    <p id="res-traits">...</p>
+                </div>
+            </div>
+
+            <div class="storage-box">
+                <p id="storage-status">Saving to Local Storage...</p>
+                <button onclick="location.reload()" class="btn-neon" style="margin-top: 20px; text-align: center;">إعادة الاختبار 🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
